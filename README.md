@@ -14,14 +14,14 @@ RU [Agrárias](https://whatsapp.com/channel/0029Vb3bhFf9sBI5Z3SY9D1F) | RU [Cent
 
 ## DAU
 
-Right now, the system has **9590 daily active users** who receive the menu every day.
+Right now, the system has **9791 daily active users** who receive the menu every day.
 
-- Agrárias = 832 users
-- Botânico = 2233 users
-- Central = 2231 users
-- Politécnico = 4294 users
+- Agrárias = 860 users, 0 views today
+- Botânico = 2258 users, 0 views today
+- Central = 2306 users, 0 views today
+- Politécnico = 4367 users, 0 views today
 
-Last updated at 16/10/2026 06:00:12 UTC
+Last updated at 11/12/2026 07:00:12 UTC
 
 ## Tech used
 
