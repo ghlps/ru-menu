@@ -14,14 +14,14 @@ RU [Agrárias](https://whatsapp.com/channel/0029Vb3bhFf9sBI5Z3SY9D1F) | RU [Cent
 
 ## DAU
 
-Right now, the system has **9791 daily active users** who receive the menu every day.
+The daily menu posts received an average of **3615.7 views per day** over the previous 7 complete days.
 
-- Agrárias = 860 users, 0 views today
-- Botânico = 2258 users, 0 views today
-- Central = 2306 users, 0 views today
-- Politécnico = 4367 users, 0 views today
+- Agrárias = 859 subscribers, 295.4 average views per day
+- Botânico = 2255 subscribers, 634.6 average views per day
+- Central = 2304 subscribers, 1004.6 average views per day
+- Politécnico = 4366 subscribers, 1681.1 average views per day
 
-Last updated at 11/12/2026 07:00:12 UTC
+Last updated at 13/12/2026 09:01:01 UTC
 
 ## Tech used
 
