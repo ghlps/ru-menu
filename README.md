@@ -76,7 +76,7 @@ Each function has a buildspec file that provides CodeBuild commands for the corr
 Go is used for all services compiled to Linux/ARM64 for the AWS Lambda.
 
 ## Example of a real menu sent
-![real-menu-sent](doc/real.png)
+<img src="doc/real.png" alt="Example of a real menu sent" width="450">
 
 ## TODO
 - Better testing between each service
