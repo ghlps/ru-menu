@@ -29,14 +29,14 @@ The whole project is stored in AWS using the infra for different things:
 
 ## DAU
 
-Right now, the system has **9756 daily active users** who receive the menu every day.
+Right now, the system has **9726 daily active users** who receive the menu every day.
 
-- Agrárias = 855 users, 0 views today
-- Botânico = 2248 users, 0 views today
-- Central = 2296 users, 0 views today
-- Politécnico = 4357 users, 0 views today
+- Agrárias = 846 users, 0 views today
+- Botânico = 2242 users, 0 views today
+- Central = 2285 users, 0 views today
+- Politécnico = 4353 users, 0 views today
 
-Last updated at 18/12/2026 07:00:12 UTC
+Last updated at 25/12/2026 07:00:12 UTC
 
 ## Tech used
 
